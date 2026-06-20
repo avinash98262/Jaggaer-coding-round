@@ -1,0 +1,72 @@
+{
+  "questions": [
+    "What is Python used for?",
+    "Which programming languages run in web browsers?",
+    "What are the main types of cloud computing services?",
+    "What does ES6 stand for?",
+    "What is the capital of France?"
+  ],
+  "results": [
+    {
+      "question": "What is Python used for?",
+      "answer": "Error calling LLM: 401 Client Error: Unauthorized for url: https://api.openai.com/v1/chat/completions",
+      "sources": [],
+      "answerable": false,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0
+      }
+    },
+    {
+      "question": "Which programming languages run in web browsers?",
+      "answer": "Error calling LLM: 401 Client Error: Unauthorized for url: https://api.openai.com/v1/chat/completions",
+      "sources": [],
+      "answerable": false,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0
+      }
+    },
+    {
+      "question": "What are the main types of cloud computing services?",
+      "answer": "Error calling LLM: 401 Client Error: Unauthorized for url: https://api.openai.com/v1/chat/completions",
+      "sources": [],
+      "answerable": false,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0
+      }
+    },
+    {
+      "question": "What does ES6 stand for?",
+      "answer": "Error calling LLM: 401 Client Error: Unauthorized for url: https://api.openai.com/v1/chat/completions",
+      "sources": [],
+      "answerable": false,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0
+      }
+    },
+    {
+      "question": "What is the capital of France?",
+      "answer": "Error calling LLM: 401 Client Error: Unauthorized for url: https://api.openai.com/v1/chat/completions",
+      "sources": [],
+      "answerable": false,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0
+      }
+    }
+  ],
+  "cost_summary": {
+    "total_cost": 0.0,
+    "total_input_tokens": 0,
+    "total_output_tokens": 0,
+    "avg_cost_per_query": 0
+  }
+}

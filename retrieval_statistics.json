@@ -1,0 +1,43 @@
+{
+  "total_documents": 1668,
+  "total_questions": 140,
+  "sample_retrieval_stats": [
+    {
+      "question_id": 1,
+      "question": "Under DPM 2025 Volume I, what authority level generally handles procurement approval within delegated limits?",
+      "chunks_retrieved": 3,
+      "top_score": 19.803705096206475,
+      "avg_score": 18.10606057814866
+    },
+    {
+      "question_id": 2,
+      "question": "According to DPM 2025 Volume II, what should happen when a proposal exceeds delegated financial powers?",
+      "chunks_retrieved": 3,
+      "top_score": 21.180906591141525,
+      "avg_score": 19.775291831636228
+    },
+    {
+      "question_id": 3,
+      "question": "How does DFPDS Booklet 2024 support compliance-oriented decision making for procurement workflows?",
+      "chunks_retrieved": 3,
+      "top_score": 17.77659430522875,
+      "avg_score": 16.777623540948284
+    },
+    {
+      "question_id": 4,
+      "question": "What governance or procedural guidance from Navy Regulations Part I is relevant for policy-grounded QA?",
+      "chunks_retrieved": 3,
+      "top_score": 19.632483789616952,
+      "avg_score": 17.031097930129217
+    },
+    {
+      "question_id": 5,
+      "question": "Which escalation principle in Navy Regulations Part II helps avoid non-compliant approvals?",
+      "chunks_retrieved": 3,
+      "top_score": 23.126912412714113,
+      "avg_score": 21.126313961944415
+    }
+  ],
+  "system_status": "BM25 Indexing: WORKING",
+  "note": "This demo shows BM25 retrieval is working correctly. API key limitation prevents Gemini calls. See instructions below."
+}

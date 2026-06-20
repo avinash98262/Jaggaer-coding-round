@@ -1,0 +1,3374 @@
+{
+  "total_questions": 140,
+  "results": [
+    {
+      "question": "Under DPM 2025 Volume I, what authority level generally handles procurement approval within delegated limits?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        19.803705096206475,
+        17.27391523635693,
+        17.24056140188258
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 1
+    },
+    {
+      "question": "According to DPM 2025 Volume II, what should happen when a proposal exceeds delegated financial powers?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        21.180906591141525,
+        19.220249388646177,
+        18.924719515120984
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 2
+    },
+    {
+      "question": "How does DFPDS Booklet 2024 support compliance-oriented decision making for procurement workflows?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        17.77659430522875,
+        17.152626869174327,
+        15.403649448441776
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 3
+    },
+    {
+      "question": "What governance or procedural guidance from Navy Regulations Part I is relevant for policy-grounded QA?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        19.632483789616952,
+        16.678674120133437,
+        14.782135880637268
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 4
+    },
+    {
+      "question": "Which escalation principle in Navy Regulations Part II helps avoid non-compliant approvals?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        23.126912412714113,
+        20.30454364184691,
+        19.947485831272218
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 5
+    },
+    {
+      "question": "How should a RAG system use Navy Regulations Part III to provide explainable answers with references?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        19.272355335159116,
+        17.819460228263633,
+        17.749362339061722
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 6
+    },
+    {
+      "question": "Under Navy Regulations Part IV, what authority level generally handles procurement approval within delegated limits?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        20.77234376653133,
+        18.80214049009383,
+        17.24056140188258
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 7
+    },
+    {
+      "question": "According to DPM 2025 Volume I, what should happen when a proposal exceeds delegated financial powers?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        21.180906591141525,
+        19.220249388646177,
+        18.924719515120984
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 8
+    },
+    {
+      "question": "How does DPM 2025 Volume II support compliance-oriented decision making for procurement workflows?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        17.77659430522875,
+        17.152626869174327,
+        15.403649448441776
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 9
+    },
+    {
+      "question": "What governance or procedural guidance from DFPDS Booklet 2024 is relevant for policy-grounded QA?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        17.677060190827937,
+        14.435889206570494,
+        12.332786532909934
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 10
+    },
+    {
+      "question": "Which escalation principle in Navy Regulations Part I helps avoid non-compliant approvals?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        19.1958736679396,
+        16.95021911787553,
+        16.928926394174134
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 11
+    },
+    {
+      "question": "How should a RAG system use Navy Regulations Part II to provide explainable answers with references?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        24.172565182036077,
+        23.259038087752604,
+        21.974576474534278
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 12
+    },
+    {
+      "question": "Under Navy Regulations Part III, what authority level generally handles procurement approval within delegated limits?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        20.77234376653133,
+        17.24056140188258,
+        16.873328532486948
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 13
+    },
+    {
+      "question": "According to Navy Regulations Part IV, what should happen when a proposal exceeds delegated financial powers?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        21.815465856262477,
+        21.180906591141525,
+        18.33272762887121
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 14
+    },
+    {
+      "question": "How does DPM 2025 Volume I support compliance-oriented decision making for procurement workflows?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        18.263038747658925,
+        17.77659430522875,
+        17.152626869174327
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 15
+    },
+    {
+      "question": "What governance or procedural guidance from DPM 2025 Volume II is relevant for policy-grounded QA?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        13.781463336353788,
+        13.72831395151315,
+        13.707737781190948
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 16
+    },
+    {
+      "question": "Which escalation principle in DFPDS Booklet 2024 helps avoid non-compliant approvals?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        15.560275284441886,
+        12.991349643748315,
+        12.045718907710455
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 17
+    },
+    {
+      "question": "How should a RAG system use Navy Regulations Part I to provide explainable answers with references?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        19.74021252906271,
+        19.272355335159116,
+        18.991767975031802
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 18
+    },
+    {
+      "question": "Under Navy Regulations Part II, what authority level generally handles procurement approval within delegated limits?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        20.77234376653133,
+        18.909218619640924,
+        17.37600639142776
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 19
+    },
+    {
+      "question": "According to Navy Regulations Part III, what should happen when a proposal exceeds delegated financial powers?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        21.180906591141525,
+        18.33272762887121,
+        18.097508460433016
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 20
+    },
+    {
+      "question": "How does Navy Regulations Part IV support compliance-oriented decision making for procurement workflows?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        17.77659430522875,
+        17.152626869174327,
+        16.892377658059253
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 21
+    },
+    {
+      "question": "What governance or procedural guidance from DPM 2025 Volume I is relevant for policy-grounded QA?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        14.129387019743692,
+        13.72831395151315,
+        13.707737781190948
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 22
+    },
+    {
+      "question": "Which escalation principle in DPM 2025 Volume II helps avoid non-compliant approvals?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        19.40577869425984,
+        14.427634666077429,
+        14.146417970514719
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 23
+    },
+    {
+      "question": "How should a RAG system use DFPDS Booklet 2024 to provide explainable answers with references?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        16.899737705089393,
+        15.079286102066296,
+        15.02577038638947
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 24
+    },
+    {
+      "question": "Under Navy Regulations Part I, what authority level generally handles procurement approval within delegated limits?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        27.555497304872716,
+        22.323381583534665,
+        17.24056140188258
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 25
+    },
+    {
+      "question": "According to Navy Regulations Part II, what should happen when a proposal exceeds delegated financial powers?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        24.997091456593466,
+        21.180906591141525,
+        18.779884420901496
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 26
+    },
+    {
+      "question": "How does Navy Regulations Part III support compliance-oriented decision making for procurement workflows?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        17.77659430522875,
+        17.152626869174327,
+        16.28133202614812
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 27
+    },
+    {
+      "question": "What governance or procedural guidance from Navy Regulations Part IV is relevant for policy-grounded QA?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        17.68598129802011,
+        17.021110920248304,
+        16.678674120133437
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 28
+    },
+    {
+      "question": "Which escalation principle in DPM 2025 Volume I helps avoid non-compliant approvals?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        19.40577869425984,
+        15.438189393068946,
+        14.427634666077429
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 29
+    },
+    {
+      "question": "How should a RAG system use DPM 2025 Volume II to provide explainable answers with references?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        16.899737705089393,
+        15.140957445724851,
+        15.079286102066296
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 30
+    },
+    {
+      "question": "Under DFPDS Booklet 2024, what authority level generally handles procurement approval within delegated limits?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        17.24056140188258,
+        16.873328532486948,
+        15.470190997188848
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 31
+    },
+    {
+      "question": "According to Navy Regulations Part I, what should happen when a proposal exceeds delegated financial powers?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        24.350472226796725,
+        23.172214303935267,
+        21.180906591141525
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 32
+    },
+    {
+      "question": "How does Navy Regulations Part II support compliance-oriented decision making for procurement workflows?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        20.74115376352426,
+        20.37235743358983,
+        19.967489938002686
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 33
+    },
+    {
+      "question": "What governance or procedural guidance from Navy Regulations Part III is relevant for policy-grounded QA?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        17.144526035481782,
+        17.038172935204738,
+        16.678674120133437
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 34
+    },
+    {
+      "question": "Which escalation principle in Navy Regulations Part IV helps avoid non-compliant approvals?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        18.354986206046405,
+        17.3660875468524,
+        17.02536782285831
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 35
+    },
+    {
+      "question": "How should a RAG system use DPM 2025 Volume I to provide explainable answers with references?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        16.899737705089393,
+        15.80547871386431,
+        15.140957445724851
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 36
+    },
+    {
+      "question": "Under DPM 2025 Volume II, what authority level generally handles procurement approval within delegated limits?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        19.803705096206475,
+        17.27391523635693,
+        17.24056140188258
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 37
+    },
+    {
+      "question": "According to DFPDS Booklet 2024, what should happen when a proposal exceeds delegated financial powers?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        21.180906591141525,
+        18.33272762887121,
+        17.427963295420557
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 38
+    },
+    {
+      "question": "How does Navy Regulations Part I support compliance-oriented decision making for procurement workflows?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        19.632483789616952,
+        18.263038747658925,
+        17.77659430522875
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 39
+    },
+    {
+      "question": "What governance or procedural guidance from Navy Regulations Part II is relevant for policy-grounded QA?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        21.220401149936844,
+        20.833790366404084,
+        19.967489938002686
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 40
+    },
+    {
+      "question": "Which escalation principle in Navy Regulations Part III helps avoid non-compliant approvals?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        19.165674069485895,
+        19.00339857522099,
+        17.595310520763608
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 41
+    },
+    {
+      "question": "How should a RAG system use Navy Regulations Part IV to provide explainable answers with references?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        19.272355335159116,
+        19.262416828645843,
+        19.136667825878853
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 42
+    },
+    {
+      "question": "Under DPM 2025 Volume I, what authority level generally handles procurement approval within delegated limits?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        19.803705096206475,
+        17.27391523635693,
+        17.24056140188258
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 43
+    },
+    {
+      "question": "According to DPM 2025 Volume II, what should happen when a proposal exceeds delegated financial powers?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        21.180906591141525,
+        19.220249388646177,
+        18.924719515120984
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 44
+    },
+    {
+      "question": "How does DFPDS Booklet 2024 support compliance-oriented decision making for procurement workflows?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        17.77659430522875,
+        17.152626869174327,
+        15.403649448441776
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 45
+    },
+    {
+      "question": "What governance or procedural guidance from Navy Regulations Part I is relevant for policy-grounded QA?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        19.632483789616952,
+        16.678674120133437,
+        14.782135880637268
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 46
+    },
+    {
+      "question": "Which escalation principle in Navy Regulations Part II helps avoid non-compliant approvals?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        23.126912412714113,
+        20.30454364184691,
+        19.947485831272218
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 47
+    },
+    {
+      "question": "How should a RAG system use Navy Regulations Part III to provide explainable answers with references?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        19.272355335159116,
+        17.819460228263633,
+        17.749362339061722
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 48
+    },
+    {
+      "question": "Under Navy Regulations Part IV, what authority level generally handles procurement approval within delegated limits?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        20.77234376653133,
+        18.80214049009383,
+        17.24056140188258
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 49
+    },
+    {
+      "question": "According to DPM 2025 Volume I, what should happen when a proposal exceeds delegated financial powers?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        21.180906591141525,
+        19.220249388646177,
+        18.924719515120984
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 50
+    },
+    {
+      "question": "How does DPM 2025 Volume II support compliance-oriented decision making for procurement workflows?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        17.77659430522875,
+        17.152626869174327,
+        15.403649448441776
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 51
+    },
+    {
+      "question": "What governance or procedural guidance from DFPDS Booklet 2024 is relevant for policy-grounded QA?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        17.677060190827937,
+        14.435889206570494,
+        12.332786532909934
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 52
+    },
+    {
+      "question": "Which escalation principle in Navy Regulations Part I helps avoid non-compliant approvals?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        19.1958736679396,
+        16.95021911787553,
+        16.928926394174134
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 53
+    },
+    {
+      "question": "How should a RAG system use Navy Regulations Part II to provide explainable answers with references?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        24.172565182036077,
+        23.259038087752604,
+        21.974576474534278
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 54
+    },
+    {
+      "question": "Under Navy Regulations Part III, what authority level generally handles procurement approval within delegated limits?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        20.77234376653133,
+        17.24056140188258,
+        16.873328532486948
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 55
+    },
+    {
+      "question": "According to Navy Regulations Part IV, what should happen when a proposal exceeds delegated financial powers?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        21.815465856262477,
+        21.180906591141525,
+        18.33272762887121
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 56
+    },
+    {
+      "question": "How does DPM 2025 Volume I support compliance-oriented decision making for procurement workflows?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        18.263038747658925,
+        17.77659430522875,
+        17.152626869174327
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 57
+    },
+    {
+      "question": "What governance or procedural guidance from DPM 2025 Volume II is relevant for policy-grounded QA?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        13.781463336353788,
+        13.72831395151315,
+        13.707737781190948
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 58
+    },
+    {
+      "question": "Which escalation principle in DFPDS Booklet 2024 helps avoid non-compliant approvals?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        15.560275284441886,
+        12.991349643748315,
+        12.045718907710455
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 59
+    },
+    {
+      "question": "How should a RAG system use Navy Regulations Part I to provide explainable answers with references?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        19.74021252906271,
+        19.272355335159116,
+        18.991767975031802
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 60
+    },
+    {
+      "question": "Under Navy Regulations Part II, what authority level generally handles procurement approval within delegated limits?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        20.77234376653133,
+        18.909218619640924,
+        17.37600639142776
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 61
+    },
+    {
+      "question": "According to Navy Regulations Part III, what should happen when a proposal exceeds delegated financial powers?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        21.180906591141525,
+        18.33272762887121,
+        18.097508460433016
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 62
+    },
+    {
+      "question": "How does Navy Regulations Part IV support compliance-oriented decision making for procurement workflows?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        17.77659430522875,
+        17.152626869174327,
+        16.892377658059253
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 63
+    },
+    {
+      "question": "What governance or procedural guidance from DPM 2025 Volume I is relevant for policy-grounded QA?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        14.129387019743692,
+        13.72831395151315,
+        13.707737781190948
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 64
+    },
+    {
+      "question": "Which escalation principle in DPM 2025 Volume II helps avoid non-compliant approvals?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        19.40577869425984,
+        14.427634666077429,
+        14.146417970514719
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 65
+    },
+    {
+      "question": "How should a RAG system use DFPDS Booklet 2024 to provide explainable answers with references?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        16.899737705089393,
+        15.079286102066296,
+        15.02577038638947
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 66
+    },
+    {
+      "question": "Under Navy Regulations Part I, what authority level generally handles procurement approval within delegated limits?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        27.555497304872716,
+        22.323381583534665,
+        17.24056140188258
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 67
+    },
+    {
+      "question": "According to Navy Regulations Part II, what should happen when a proposal exceeds delegated financial powers?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        24.997091456593466,
+        21.180906591141525,
+        18.779884420901496
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 68
+    },
+    {
+      "question": "How does Navy Regulations Part III support compliance-oriented decision making for procurement workflows?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        17.77659430522875,
+        17.152626869174327,
+        16.28133202614812
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 69
+    },
+    {
+      "question": "What governance or procedural guidance from Navy Regulations Part IV is relevant for policy-grounded QA?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        17.68598129802011,
+        17.021110920248304,
+        16.678674120133437
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 70
+    },
+    {
+      "question": "Which escalation principle in DPM 2025 Volume I helps avoid non-compliant approvals?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        19.40577869425984,
+        15.438189393068946,
+        14.427634666077429
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 71
+    },
+    {
+      "question": "How should a RAG system use DPM 2025 Volume II to provide explainable answers with references?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        16.899737705089393,
+        15.140957445724851,
+        15.079286102066296
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 72
+    },
+    {
+      "question": "Under DFPDS Booklet 2024, what authority level generally handles procurement approval within delegated limits?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        17.24056140188258,
+        16.873328532486948,
+        15.470190997188848
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 73
+    },
+    {
+      "question": "According to Navy Regulations Part I, what should happen when a proposal exceeds delegated financial powers?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        24.350472226796725,
+        23.172214303935267,
+        21.180906591141525
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 74
+    },
+    {
+      "question": "How does Navy Regulations Part II support compliance-oriented decision making for procurement workflows?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        20.74115376352426,
+        20.37235743358983,
+        19.967489938002686
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 75
+    },
+    {
+      "question": "What governance or procedural guidance from Navy Regulations Part III is relevant for policy-grounded QA?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        17.144526035481782,
+        17.038172935204738,
+        16.678674120133437
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 76
+    },
+    {
+      "question": "Which escalation principle in Navy Regulations Part IV helps avoid non-compliant approvals?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        18.354986206046405,
+        17.3660875468524,
+        17.02536782285831
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 77
+    },
+    {
+      "question": "How should a RAG system use DPM 2025 Volume I to provide explainable answers with references?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        16.899737705089393,
+        15.80547871386431,
+        15.140957445724851
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 78
+    },
+    {
+      "question": "Under DPM 2025 Volume II, what authority level generally handles procurement approval within delegated limits?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        19.803705096206475,
+        17.27391523635693,
+        17.24056140188258
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 79
+    },
+    {
+      "question": "According to DFPDS Booklet 2024, what should happen when a proposal exceeds delegated financial powers?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        21.180906591141525,
+        18.33272762887121,
+        17.427963295420557
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 80
+    },
+    {
+      "question": "How does Navy Regulations Part I support compliance-oriented decision making for procurement workflows?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        19.632483789616952,
+        18.263038747658925,
+        17.77659430522875
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 81
+    },
+    {
+      "question": "What governance or procedural guidance from Navy Regulations Part II is relevant for policy-grounded QA?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        21.220401149936844,
+        20.833790366404084,
+        19.967489938002686
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 82
+    },
+    {
+      "question": "Which escalation principle in Navy Regulations Part III helps avoid non-compliant approvals?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        19.165674069485895,
+        19.00339857522099,
+        17.595310520763608
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 83
+    },
+    {
+      "question": "How should a RAG system use Navy Regulations Part IV to provide explainable answers with references?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        19.272355335159116,
+        19.262416828645843,
+        19.136667825878853
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 84
+    },
+    {
+      "question": "Under DPM 2025 Volume I, what authority level generally handles procurement approval within delegated limits?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        19.803705096206475,
+        17.27391523635693,
+        17.24056140188258
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 85
+    },
+    {
+      "question": "According to DPM 2025 Volume II, what should happen when a proposal exceeds delegated financial powers?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        21.180906591141525,
+        19.220249388646177,
+        18.924719515120984
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 86
+    },
+    {
+      "question": "How does DFPDS Booklet 2024 support compliance-oriented decision making for procurement workflows?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        17.77659430522875,
+        17.152626869174327,
+        15.403649448441776
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 87
+    },
+    {
+      "question": "What governance or procedural guidance from Navy Regulations Part I is relevant for policy-grounded QA?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        19.632483789616952,
+        16.678674120133437,
+        14.782135880637268
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 88
+    },
+    {
+      "question": "Which escalation principle in Navy Regulations Part II helps avoid non-compliant approvals?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        23.126912412714113,
+        20.30454364184691,
+        19.947485831272218
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 89
+    },
+    {
+      "question": "How should a RAG system use Navy Regulations Part III to provide explainable answers with references?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        19.272355335159116,
+        17.819460228263633,
+        17.749362339061722
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 90
+    },
+    {
+      "question": "Under Navy Regulations Part IV, what authority level generally handles procurement approval within delegated limits?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        20.77234376653133,
+        18.80214049009383,
+        17.24056140188258
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 91
+    },
+    {
+      "question": "According to DPM 2025 Volume I, what should happen when a proposal exceeds delegated financial powers?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        21.180906591141525,
+        19.220249388646177,
+        18.924719515120984
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 92
+    },
+    {
+      "question": "How does DPM 2025 Volume II support compliance-oriented decision making for procurement workflows?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        17.77659430522875,
+        17.152626869174327,
+        15.403649448441776
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 93
+    },
+    {
+      "question": "What governance or procedural guidance from DFPDS Booklet 2024 is relevant for policy-grounded QA?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        17.677060190827937,
+        14.435889206570494,
+        12.332786532909934
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 94
+    },
+    {
+      "question": "Which escalation principle in Navy Regulations Part I helps avoid non-compliant approvals?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        19.1958736679396,
+        16.95021911787553,
+        16.928926394174134
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 95
+    },
+    {
+      "question": "How should a RAG system use Navy Regulations Part II to provide explainable answers with references?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        24.172565182036077,
+        23.259038087752604,
+        21.974576474534278
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 96
+    },
+    {
+      "question": "Under Navy Regulations Part III, what authority level generally handles procurement approval within delegated limits?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        20.77234376653133,
+        17.24056140188258,
+        16.873328532486948
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 97
+    },
+    {
+      "question": "According to Navy Regulations Part IV, what should happen when a proposal exceeds delegated financial powers?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        21.815465856262477,
+        21.180906591141525,
+        18.33272762887121
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 98
+    },
+    {
+      "question": "How does DPM 2025 Volume I support compliance-oriented decision making for procurement workflows?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        18.263038747658925,
+        17.77659430522875,
+        17.152626869174327
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 99
+    },
+    {
+      "question": "What governance or procedural guidance from DPM 2025 Volume II is relevant for policy-grounded QA?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        13.781463336353788,
+        13.72831395151315,
+        13.707737781190948
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 100
+    },
+    {
+      "question": "Which escalation principle in DFPDS Booklet 2024 helps avoid non-compliant approvals?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        15.560275284441886,
+        12.991349643748315,
+        12.045718907710455
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 101
+    },
+    {
+      "question": "How should a RAG system use Navy Regulations Part I to provide explainable answers with references?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        19.74021252906271,
+        19.272355335159116,
+        18.991767975031802
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 102
+    },
+    {
+      "question": "Under Navy Regulations Part II, what authority level generally handles procurement approval within delegated limits?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        20.77234376653133,
+        18.909218619640924,
+        17.37600639142776
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 103
+    },
+    {
+      "question": "According to Navy Regulations Part III, what should happen when a proposal exceeds delegated financial powers?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        21.180906591141525,
+        18.33272762887121,
+        18.097508460433016
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 104
+    },
+    {
+      "question": "How does Navy Regulations Part IV support compliance-oriented decision making for procurement workflows?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        17.77659430522875,
+        17.152626869174327,
+        16.892377658059253
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 105
+    },
+    {
+      "question": "What governance or procedural guidance from DPM 2025 Volume I is relevant for policy-grounded QA?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        14.129387019743692,
+        13.72831395151315,
+        13.707737781190948
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 106
+    },
+    {
+      "question": "Which escalation principle in DPM 2025 Volume II helps avoid non-compliant approvals?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        19.40577869425984,
+        14.427634666077429,
+        14.146417970514719
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 107
+    },
+    {
+      "question": "How should a RAG system use DFPDS Booklet 2024 to provide explainable answers with references?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        16.899737705089393,
+        15.079286102066296,
+        15.02577038638947
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 108
+    },
+    {
+      "question": "Under Navy Regulations Part I, what authority level generally handles procurement approval within delegated limits?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        27.555497304872716,
+        22.323381583534665,
+        17.24056140188258
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 109
+    },
+    {
+      "question": "According to Navy Regulations Part II, what should happen when a proposal exceeds delegated financial powers?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        24.997091456593466,
+        21.180906591141525,
+        18.779884420901496
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 110
+    },
+    {
+      "question": "How does Navy Regulations Part III support compliance-oriented decision making for procurement workflows?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        17.77659430522875,
+        17.152626869174327,
+        16.28133202614812
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 111
+    },
+    {
+      "question": "What governance or procedural guidance from Navy Regulations Part IV is relevant for policy-grounded QA?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        17.68598129802011,
+        17.021110920248304,
+        16.678674120133437
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 112
+    },
+    {
+      "question": "Which escalation principle in DPM 2025 Volume I helps avoid non-compliant approvals?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        19.40577869425984,
+        15.438189393068946,
+        14.427634666077429
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 113
+    },
+    {
+      "question": "How should a RAG system use DPM 2025 Volume II to provide explainable answers with references?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        16.899737705089393,
+        15.140957445724851,
+        15.079286102066296
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 114
+    },
+    {
+      "question": "Under DFPDS Booklet 2024, what authority level generally handles procurement approval within delegated limits?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        17.24056140188258,
+        16.873328532486948,
+        15.470190997188848
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 115
+    },
+    {
+      "question": "According to Navy Regulations Part I, what should happen when a proposal exceeds delegated financial powers?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        24.350472226796725,
+        23.172214303935267,
+        21.180906591141525
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 116
+    },
+    {
+      "question": "How does Navy Regulations Part II support compliance-oriented decision making for procurement workflows?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        20.74115376352426,
+        20.37235743358983,
+        19.967489938002686
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 117
+    },
+    {
+      "question": "What governance or procedural guidance from Navy Regulations Part III is relevant for policy-grounded QA?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        17.144526035481782,
+        17.038172935204738,
+        16.678674120133437
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 118
+    },
+    {
+      "question": "Which escalation principle in Navy Regulations Part IV helps avoid non-compliant approvals?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        18.354986206046405,
+        17.3660875468524,
+        17.02536782285831
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 119
+    },
+    {
+      "question": "How should a RAG system use DPM 2025 Volume I to provide explainable answers with references?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        16.899737705089393,
+        15.80547871386431,
+        15.140957445724851
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 120
+    },
+    {
+      "question": "Under DPM 2025 Volume II, what authority level generally handles procurement approval within delegated limits?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        19.803705096206475,
+        17.27391523635693,
+        17.24056140188258
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 121
+    },
+    {
+      "question": "According to DFPDS Booklet 2024, what should happen when a proposal exceeds delegated financial powers?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        21.180906591141525,
+        18.33272762887121,
+        17.427963295420557
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 122
+    },
+    {
+      "question": "How does Navy Regulations Part I support compliance-oriented decision making for procurement workflows?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        19.632483789616952,
+        18.263038747658925,
+        17.77659430522875
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 123
+    },
+    {
+      "question": "What governance or procedural guidance from Navy Regulations Part II is relevant for policy-grounded QA?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        21.220401149936844,
+        20.833790366404084,
+        19.967489938002686
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 124
+    },
+    {
+      "question": "Which escalation principle in Navy Regulations Part III helps avoid non-compliant approvals?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        19.165674069485895,
+        19.00339857522099,
+        17.595310520763608
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 125
+    },
+    {
+      "question": "How should a RAG system use Navy Regulations Part IV to provide explainable answers with references?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        19.272355335159116,
+        19.262416828645843,
+        19.136667825878853
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 126
+    },
+    {
+      "question": "Under DPM 2025 Volume I, what authority level generally handles procurement approval within delegated limits?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        19.803705096206475,
+        17.27391523635693,
+        17.24056140188258
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 127
+    },
+    {
+      "question": "According to DPM 2025 Volume II, what should happen when a proposal exceeds delegated financial powers?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        21.180906591141525,
+        19.220249388646177,
+        18.924719515120984
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 128
+    },
+    {
+      "question": "How does DFPDS Booklet 2024 support compliance-oriented decision making for procurement workflows?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        17.77659430522875,
+        17.152626869174327,
+        15.403649448441776
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 129
+    },
+    {
+      "question": "What governance or procedural guidance from Navy Regulations Part I is relevant for policy-grounded QA?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        19.632483789616952,
+        16.678674120133437,
+        14.782135880637268
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 130
+    },
+    {
+      "question": "Which escalation principle in Navy Regulations Part II helps avoid non-compliant approvals?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        23.126912412714113,
+        20.30454364184691,
+        19.947485831272218
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 131
+    },
+    {
+      "question": "How should a RAG system use Navy Regulations Part III to provide explainable answers with references?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        19.272355335159116,
+        17.819460228263633,
+        17.749362339061722
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 132
+    },
+    {
+      "question": "Under Navy Regulations Part IV, what authority level generally handles procurement approval within delegated limits?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        20.77234376653133,
+        18.80214049009383,
+        17.24056140188258
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 133
+    },
+    {
+      "question": "According to DPM 2025 Volume I, what should happen when a proposal exceeds delegated financial powers?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        21.180906591141525,
+        19.220249388646177,
+        18.924719515120984
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 134
+    },
+    {
+      "question": "How does DPM 2025 Volume II support compliance-oriented decision making for procurement workflows?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        17.77659430522875,
+        17.152626869174327,
+        15.403649448441776
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 135
+    },
+    {
+      "question": "What governance or procedural guidance from DFPDS Booklet 2024 is relevant for policy-grounded QA?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        17.677060190827937,
+        14.435889206570494,
+        12.332786532909934
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 136
+    },
+    {
+      "question": "Which escalation principle in Navy Regulations Part I helps avoid non-compliant approvals?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        19.1958736679396,
+        16.95021911787553,
+        16.928926394174134
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 137
+    },
+    {
+      "question": "How should a RAG system use Navy Regulations Part II to provide explainable answers with references?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        24.172565182036077,
+        23.259038087752604,
+        21.974576474534278
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 138
+    },
+    {
+      "question": "Under Navy Regulations Part III, what authority level generally handles procurement approval within delegated limits?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        20.77234376653133,
+        17.24056140188258,
+        16.873328532486948
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 139
+    },
+    {
+      "question": "According to Navy Regulations Part IV, what should happen when a proposal exceeds delegated financial powers?",
+      "answer": "[Could not generate answer - API Error]",
+      "sources": [
+        "Unknown"
+      ],
+      "bm25_scores": [
+        21.815465856262477,
+        21.180906591141525,
+        18.33272762887121
+      ],
+      "prediction": "[Could not generate answer - API Error]",
+      "pred_source": "Unknown",
+      "pred_section": "",
+      "answerable": true,
+      "token_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost": 0,
+        "success": false,
+        "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods."
+      },
+      "id": 140
+    }
+  ],
+  "cost_summary": {
+    "total_cost": 0.0,
+    "total_input_tokens": 0,
+    "total_output_tokens": 0,
+    "total_queries": 140,
+    "successful_queries": 0,
+    "failed_queries": 140,
+    "avg_cost_per_query": 0
+  }
+}
